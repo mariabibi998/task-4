@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f1e8;
+    padding:40px;
+}
+
+h2{
+    width:600px;
+    margin:auto;
+    margin-bottom:15px;
+}
+
+.form-box{
+    width:600px;
+    margin:auto;
+    background:#fff;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 0 8px rgba(0,0,0,0.2);
+}
+
+.row{
+    display:flex;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.col{
+    flex:1;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+textarea{
+    height:100px;
+    resize:none;
+}
+
+.gender,
+.skills{
+    margin-top:8px;
+}
+
+.gender label,
+.skills label{
+    display:inline;
+    font-weight:normal;
+    margin-right:15px;
+}
+
+.file{
+    border:1px dashed #bbb;
+    padding:12px;
+}
+
+.checkbox{
+    margin:15px 0;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.submit{
+    width:50%;
+    background:#2f6f4f;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.reset{
+    width:50%;
+    background:white;
+    color:#b55b36;
+    border:1px solid #b55b36;
+    padding:12px;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<h2>7. Registration Form</h2>
+
+<div class="form-box">
+
+<form>
+
+<div class="row">
+<div class="col">
+<label>FULL NAME</label>
+<input type="text" placeholder="Enter your full name">
+</div>
+
+<div class="col">
+<label>EMAIL</label>
+<input type="email" placeholder="Enter your email">
+</div>
+</div>
+
+<div class="row">
+<div class="col">
+<label>PHONE NUMBER</label>
+<input type="tel" placeholder="03XX-XXXXXXX">
+</div>
+
+<div class="col">
+<label>DATE OF BIRTH</label>
+<input type="date">
+</div>
+</div>
+
+<label>PASSWORD</label>
+<input type="password" placeholder="Enter your password">
+
+<br><br>
+
+<div class="row">
+<div class="col">
+<label>AGE</label>
+<input type="number" placeholder="Enter your age">
+</div>
+
+<div class="col">
+<label>COUNTRY</label>
+<select>
+<option>Select Country</option>
+<option>Pakistan</option>
+<option>India</option>
+<option>Bangladesh</option>
+<option>UAE</option>
+</select>
+</div>
+</div>
+
+<label>SELECT COURSE</label>
+<select>
+<option>Select a Course</option>
+<option>HTML</option>
+<option>CSS</option>
+<option>JavaScript</option>
+<option>Python</option>
+</select>
+
+<br><br>
+
+<label>EXPERIENCE LEVEL</label>
+<input type="range" min="1" max="10">
+
+<br><br>
+
+<label>CHOOSE GENDER</label>
+
+<div class="gender">
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</div>
+
+<br>
+
+<label>SELECT SKILLS</label>
+
+<div class="skills">
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript
+</div>
+
+<br>
+
+<label>UPLOAD PROFILE PICTURE</label>
+<input class="file" type="file">
+
+<br><br>
+
+<label>MESSAGE</label>
+<textarea placeholder="Write your message"></textarea>
+
+<div class="checkbox">
+<input type="checkbox">
+I agree to the Terms & Conditions and Privacy Policy
+</div>
+
+<div class="buttons">
+<input class="submit" type="submit" value="Submit">
+<input class="reset" type="reset" value="Reset">
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
